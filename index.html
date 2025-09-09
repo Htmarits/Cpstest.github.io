@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Кликер — Начало</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #06b6d4, #3b82f6);
+      color: white;
+      text-align: center;
+    }
+    .container {
+      background: rgba(0,0,0,0.4);
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 600px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+    button {
+      margin-top: 25px;
+      padding: 15px 30px;
+      font-size: 20px;
+      font-weight: bold;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      background: linear-gradient(to right, #10b981, #3b82f6);
+      color: white;
+      transition: transform 0.2s, background 0.3s;
+    }
+    button:hover {
+      background: linear-gradient(to right, #059669, #2563eb);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎮 Добро пожаловать в кликер!</h1>
+    <p>Правила просты:</p>
+    <p>1️⃣ Жмите кнопку «Клик!» как можно быстрее.<br>  
+       2️⃣ Вы можете выбрать режим: 10, 30 или 60 секунд.<br>  
+       3️⃣ В конце игры покажется ваш результат и рекорд CPS.</p>
+    <p>Готов? 🚀</p>
+    <button onclick="startGame()">Начать игру</button>
+  </div>
+
+  <script>
+    function startGame() {
+      window.location.href = "game.html";
+    }
+  </script>
+</body>
+</html>
